@@ -8,6 +8,7 @@ public class HomeController : Controller
 {
     public IActionResult Index()
     {
+         ViewData["Message"] = "Xin chào các bạn!";
         return View();
     }
 
