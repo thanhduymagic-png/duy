@@ -8,7 +8,7 @@ public class HomeController : Controller
 {
     public IActionResult Index()
     {
-         ViewData["Message"] = "Xin chào ";
+         ViewData["Message"] = "nước lọc";
         return View();
     }
 
